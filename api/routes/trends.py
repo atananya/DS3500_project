@@ -46,6 +46,7 @@ def to_records(df: pd.DataFrame) -> list:
 # When D's cache is merged, wrap this endpoint with it, keyed on ("trends", sorted drugs, metric).
 # When C's validation is merged, swap the drug and metric checks for the shared helpers.
 @router.get("/trends")
+@cached("trends")
 def get_trends(
     drugs: list[str] = Query(..., description="One or more brand names, e.g. ?drugs=Ozempic&drugs=Trulicity"),
     metric: str = Query("claims", description="claims, spending or beneficiaries"),

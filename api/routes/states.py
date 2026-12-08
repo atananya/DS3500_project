@@ -59,6 +59,7 @@ def _check_inputs(conn, drug: str, year: int, metric: str) -> str:
 
 
 @router.get("/states")
+@cached("states")
 def get_states(
     drug: str = Query(..., description="Brand name, e.g. Ozempic"),
     year: int = Query(..., description="Data year, e.g. 2023"),

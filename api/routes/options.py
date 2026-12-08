@@ -13,6 +13,7 @@ router = APIRouter()
 
 
 @router.get("/options")
+@cached("options")
 def get_options():
     logger.info("GET /options")
     conn = get_connection()
