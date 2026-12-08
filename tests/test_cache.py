@@ -1,6 +1,9 @@
 import pytest
 
-from api.cache import MISSING, TTLCache, make_key
+import sqlite3
+
+from api import cache as cache_module
+from api.cache import MISSING, TTLCache, cached, make_key
 
 
 class FakeClock:
@@ -78,3 +81,23 @@ def test_clear_empties_cache_and_resets_counts():
 def test_ttl_must_be_positive():
     with pytest.raises(ValueError):
         TTLCache(ttl_seconds=0)
+
+def test_key_ignores_non_request_values_like_db_connections():
+    conn_a = sqlite3.connect(":memory:")
+    conn_b = sqlite3.connect(":memory:")
+    assert make_key("states", {"drug": "Ozempic", "conn": conn_a}) == \
+        make_key("states", {"drug": "Ozempic", "conn": conn_b})
+
+
+def test_cached_endpoint_runs_once_for_repeated_request():
+    cache_module.cache.clear()
+    calls = []
+
+    @cached("demo")
+    def endpoint(drug, conn=None):
+        calls.append(drug)
+        return [{"drug": drug}]
+
+    assert endpoint(drug="Ozempic", conn=sqlite3.connect(":memory:")) == [{"drug": "Ozempic"}]
+    assert endpoint(drug="Ozempic", conn=sqlite3.connect(":memory:")) == [{"drug": "Ozempic"}]
+    assert calls == ["Ozempic"]

@@ -4,6 +4,7 @@ import logging
 import pandas as pd
 from fastapi import APIRouter, HTTPException
 
+from api.cache import cached
 from api.db import get_connection
 from api.routes.trends import METRICS
 

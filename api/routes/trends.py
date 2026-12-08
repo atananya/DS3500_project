@@ -4,6 +4,7 @@ import logging
 import pandas as pd
 from fastapi import APIRouter, HTTPException, Query
 
+from api.cache import cached
 from api.db import get_connection
 
 logger = logging.getLogger(__name__)

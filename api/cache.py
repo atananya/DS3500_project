@@ -21,9 +21,13 @@ def _freeze(value):
         return tuple(sorted((k, _freeze(v)) for k, v in value.items()))
     return value
 
+_KEYABLE_TYPES = (str, int, float, bool, type(None), list, tuple, set, dict)
+
 def make_key(endpoint, params):
     """Build a cache key from the endpoint name and its request parameters."""
-    return (endpoint, tuple(sorted((name, _freeze(v)) for name, v in params.items())))
+    return (endpoint, tuple(sorted(
+        (name, _freeze(v)) for name, v in params.items() if isinstance(v, _KEYABLE_TYPES)
+    )))
 class TTLCache:
     """A small thread-safe in-memory cache whose entries expire after ttl_seconds."""
 

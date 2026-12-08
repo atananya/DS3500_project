@@ -9,7 +9,7 @@ API_URL = os.getenv("API_URL", "http://localhost:8000")
 
 METRIC_LABELS = {
     "claims": "Total claims",
-    "cost": "Total drug cost ($)",
+    "spending": "Total drug cost ($)",
     "beneficiaries": "Beneficiaries",
     "claims_per_bene": "Claims per beneficiary",
     "cost_per_claim": "Cost per claim ($)",

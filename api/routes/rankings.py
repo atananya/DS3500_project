@@ -1,3 +1,4 @@
+import sqlite3
 from contextlib import closing
 
 from fastapi import APIRouter, HTTPException, Query
@@ -11,17 +12,29 @@ TABLE = "prescriptions"
 COL_YEAR = "year"              
 COL_GEO_LEVEL = "geo_level"    
 COL_STATE = "state" 
-COL_DRUG = "brand_name" 
+COL_DRUG = "drug"
 STATE_LEVEL = "State"
 
 METRICS = {
-    "claims": ("total_claims", None),
-    "cost": ("total_cost", None),
-    "beneficiaries": ("total_beneficiaries", None),
-    "claims_per_bene": ("total_claims", "total_beneficiaries"),
-    "cost_per_claim": ("total_cost", "total_claims"),
+    "claims": ("claims", None),
+    "spending": ("spending", None),
+    "beneficiaries": ("beneficiaries", None),
+    "claims_per_bene": ("claims", "beneficiaries"),
+    "cost_per_claim": ("spending", "claims"),
 }
-MAX_N = 60
+MAX_N = 51
+
+US_STATES = {
+    "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado",
+    "Connecticut", "Delaware", "District of Columbia", "Florida", "Georgia",
+    "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky",
+    "Louisiana", "Maine", "Maryland", "Massachusetts", "Michigan", "Minnesota",
+    "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada", "New Hampshire",
+    "New Jersey", "New Mexico", "New York", "North Carolina", "North Dakota",
+    "Ohio", "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island",
+    "South Carolina", "South Dakota", "Tennessee", "Texas", "Utah", "Vermont",
+    "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming",
+}
 
 
 def _bad_request(message):
@@ -50,6 +63,8 @@ def rank_states(records, n):
 
     ranked = []
     for rec in records:
+        if rec["state"] not in US_STATES:
+            continue
         start, end = rec["start_value"], rec["end_value"]
         if start is None or end is None or start <= 0:
             continue
@@ -117,8 +132,9 @@ def get_rankings(
 
     try:
         conn = get_connection()
-    except FileNotFoundError as exc:
+    except (FileNotFoundError, RuntimeError) as exc:  # database file is missing
         raise HTTPException(status_code=503, detail=str(exc))
+    conn.row_factory = sqlite3.Row
 
     with closing(conn):
         known_drugs = {d.lower() for d in _distinct_values(conn, COL_DRUG)}
