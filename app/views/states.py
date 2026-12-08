@@ -59,7 +59,7 @@ def render():
         return
 
     df = pd.DataFrame(data)
-    df["abbr"] = df["state"].map(STATE_ABBR)
+    df["abbr"] = df["state"].map(lambda s: s if s in STATE_ABBR.values() else STATE_ABBR.get(s))
     dropped = df[df["abbr"].isna()]["state"].tolist()
     df = df.dropna(subset=["abbr"])
 

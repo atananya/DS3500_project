@@ -5,8 +5,8 @@ import sqlite3
 import pytest
 from fastapi.testclient import TestClient
 
-from api.db import get_db
 from api.main import app
+from api.routes.states import get_db
 
 ROWS = [
     # geo_lvl, state, drug, year, claims, cost, benes
@@ -24,10 +24,10 @@ def client():
     conn = sqlite3.connect(":memory:", check_same_thread=False)
     conn.row_factory = sqlite3.Row
     conn.execute(
-        "CREATE TABLE prescriptions (Prscrbr_Geo_Lvl TEXT, Prscrbr_Geo_Desc TEXT, "
-        "Brnd_Name TEXT, year INTEGER, Tot_Clms REAL, Tot_Drug_Cst REAL, Tot_Benes REAL)"
+        "CREATE TABLE prescriptions (geo_level TEXT, state TEXT, drug TEXT, year INTEGER, "
+        "claims INTEGER, spending REAL, beneficiaries REAL)"
     )
-    conn.executemany("INSERT INTO prescriptions VALUES (?,?,?,?,?,?,?)", ROWS)
+    conn.executemany("INSERT INTO prescriptions (geo_level, state, drug, year, claims, spending, beneficiaries) VALUES (?,?,?,?,?,?,?)", ROWS)
 
     app.dependency_overrides[get_db] = lambda: conn
     yield TestClient(app)

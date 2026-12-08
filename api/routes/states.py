@@ -3,21 +3,31 @@ import sqlite3
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 
-from api.db import get_db
+from api.db import get_connection
 
 router = APIRouter()
 
 # ---- Match these to the table/columns in A's medicare.db -------------------
 # Check with:  sqlite3 data/medicare.db ".schema"
 TABLE = "prescriptions"
-COL_GEO_LVL = "Prscrbr_Geo_Lvl"    # 'State' / 'National'
-COL_STATE = "Prscrbr_Geo_Desc"     # full state name, e.g. 'Ohio'
-COL_DRUG = "Brnd_Name"             # e.g. 'Ozempic'
-COL_YEAR = "year"                  # added by A's load_data.py
-COL_CLAIMS = "Tot_Clms"
-COL_COST = "Tot_Drug_Cst"
-COL_BENES = "Tot_Benes"
+COL_GEO_LVL = "geo_level"      # 'State' / 'National'
+COL_STATE = "state"
+COL_DRUG = "drug"              # brand name, e.g. 'Ozempic'
+COL_YEAR = "year"
+COL_CLAIMS = "claims"
+COL_COST = "spending"
+COL_BENES = "beneficiaries"
 # ---------------------------------------------------------------------------
+
+def get_db():
+    """FastAPI dependency wrapping Coco's get_connection()."""
+    conn = get_connection()
+    conn.row_factory = sqlite3.Row
+    try:
+        yield conn
+    finally:
+        conn.close()
+
 
 # metric name -> (numerator column, denominator column or None)
 METRICS = {
@@ -69,7 +79,7 @@ def get_states(
     sql = f"""
         SELECT {COL_STATE} AS state, {value_sql} AS value
         FROM {TABLE}
-        WHERE {COL_GEO_LVL} = 'State'
+        WHERE LOWER({COL_GEO_LVL}) = 'state'
           AND {COL_DRUG} = ?
           AND {COL_YEAR} = ?
           {extra_where}
