@@ -1,6 +1,8 @@
-data/medicare.db
-.venv/
+venv/
 __pycache__/
 .pytest_cache/
 *.pyc
 .DS_Store
+.mypy_cache/
+data/raw/
+tests/test_trends.db

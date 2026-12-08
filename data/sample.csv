@@ -1,0 +1,520 @@
+geo_level,state,drug,generic,prescribers,claims,spending,beneficiaries,year
+National,National,Bydureon,Exenatide Microspheres,20479,179640,98619749.33,37763.0,2014
+National,National,Bydureon Pen,Exenatide Microspheres,4812,11221,6714759.63,6752.0,2014
+National,National,Byetta,Exenatide,33794,221279,127328723.79,47324.0,2014
+National,National,Trulicity,Dulaglutide,165,215,150258.03,186.0,2014
+National,National,Victoza 2-Pak,Liraglutide,42643,302390,133376790.61,79894.0,2014
+National,National,Victoza 3-Pak,Liraglutide,54203,571371,425200635.85,135616.0,2014
+State,California,Bydureon,Exenatide Microspheres,1662,18212,9578047.92,3569.0,2014
+State,California,Bydureon Pen,Exenatide Microspheres,377,1000,556636.94,572.0,2014
+State,California,Byetta,Exenatide,2445,16688,9284431.68,3476.0,2014
+State,California,Trulicity,Dulaglutide,15,17,13564.56,15.0,2014
+State,California,Victoza 2-Pak,Liraglutide,3069,26446,11292177.64,6551.0,2014
+State,California,Victoza 3-Pak,Liraglutide,3742,47329,32906531.75,10382.0,2014
+State,Florida,Bydureon,Exenatide Microspheres,1241,11881,6717362.98,2771.0,2014
+State,Florida,Bydureon Pen,Exenatide Microspheres,291,769,489961.01,482.0,2014
+State,Florida,Byetta,Exenatide,2019,12542,7314791.91,2949.0,2014
+State,Florida,Victoza 2-Pak,Liraglutide,2701,20007,8992621.14,5666.0,2014
+State,Florida,Victoza 3-Pak,Liraglutide,3341,33593,26326448.13,9024.0,2014
+State,Massachusetts,Bydureon,Exenatide Microspheres,279,2371,1281646.62,470.0,2014
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,67,158,88284.35,87.0,2014
+State,Massachusetts,Byetta,Exenatide,627,4368,2463432.95,924.0,2014
+State,Massachusetts,Victoza 2-Pak,Liraglutide,612,4238,1919157.12,1099.0,2014
+State,Massachusetts,Victoza 3-Pak,Liraglutide,713,6860,5184044.96,1612.0,2014
+State,Texas,Bydureon,Exenatide Microspheres,1596,14177,7747097.86,3278.0,2014
+State,Texas,Bydureon Pen,Exenatide Microspheres,382,828,486377.98,521.0,2014
+State,Texas,Byetta,Exenatide,2442,14465,8412221.56,3513.0,2014
+State,Texas,Trulicity,Dulaglutide,10,12,6515.35,,2014
+State,Texas,Victoza 2-Pak,Liraglutide,3614,26900,11939544.42,7849.0,2014
+State,Texas,Victoza 3-Pak,Liraglutide,4380,47582,35847351.18,12140.0,2014
+National,National,Bydureon,Exenatide Microspheres,18613,130174,82968869.33,28847.0,2015
+National,National,Bydureon Pen,Exenatide Microspheres,21427,151400,95937361.41,40989.0,2015
+National,National,Byetta,Exenatide,29982,177822,123422769.42,38728.0,2015
+National,National,Saxenda,Liraglutide,6,16,17676.21,,2015
+National,National,Trulicity,Dulaglutide,9991,52989,35696327.55,17418.0,2015
+National,National,Victoza 2-Pak,Liraglutide,49298,353573,177268615.62,93221.0,2015
+National,National,Victoza 3-Pak,Liraglutide,62657,686274,580737433.31,160570.0,2015
+State,California,Bydureon,Exenatide Microspheres,1460,12661,7757689.66,2601.0,2015
+State,California,Bydureon Pen,Exenatide Microspheres,1547,12903,7910327.68,3412.0,2015
+State,California,Byetta,Exenatide,2013,11975,8123660.52,2608.0,2015
+State,California,Saxenda,Liraglutide,5,12,13289.57,,2015
+State,California,Trulicity,Dulaglutide,814,5680,3654764.78,1774.0,2015
+State,California,Victoza 2-Pak,Liraglutide,3422,28801,14070633.17,7102.0,2015
+State,California,Victoza 3-Pak,Liraglutide,4400,56259,44866857.83,12107.0,2015
+State,Florida,Bydureon,Exenatide Microspheres,1116,8357,5420573.25,2020.0,2015
+State,Florida,Bydureon Pen,Exenatide Microspheres,1283,10391,6774796.66,3053.0,2015
+State,Florida,Byetta,Exenatide,1680,8839,6378367.5,2163.0,2015
+State,Florida,Trulicity,Dulaglutide,588,3449,2506270.51,1208.0,2015
+State,Florida,Victoza 2-Pak,Liraglutide,3138,23657,12220832.94,6603.0,2015
+State,Florida,Victoza 3-Pak,Liraglutide,3787,40573,35962607.3,10642.0,2015
+State,Massachusetts,Bydureon,Exenatide Microspheres,272,1936,1225102.47,396.0,2015
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,349,2555,1535584.59,634.0,2015
+State,Massachusetts,Byetta,Exenatide,582,3831,2599182.28,814.0,2015
+State,Massachusetts,Trulicity,Dulaglutide,217,1405,889629.49,466.0,2015
+State,Massachusetts,Victoza 2-Pak,Liraglutide,780,5959,3051751.59,1515.0,2015
+State,Massachusetts,Victoza 3-Pak,Liraglutide,925,9849,8449451.77,2299.0,2015
+State,Texas,Bydureon,Exenatide Microspheres,1563,10921,6915794.32,2700.0,2015
+State,Texas,Bydureon Pen,Exenatide Microspheres,1798,12591,8085330.85,3808.0,2015
+State,Texas,Byetta,Exenatide,2163,11715,8076274.01,2897.0,2015
+State,Texas,Trulicity,Dulaglutide,906,4649,3113273.41,1598.0,2015
+State,Texas,Victoza 2-Pak,Liraglutide,4103,30845,15842306.19,9137.0,2015
+State,Texas,Victoza 3-Pak,Liraglutide,4961,55840,48085456.0,14160.0,2015
+National,National,Bydureon,Exenatide Microspheres,14417,87262,64543517.84,19097.0,2016
+National,National,Bydureon Pen,Exenatide Microspheres,29194,239913,172193817.96,55356.0,2016
+National,National,Byetta,Exenatide,23452,126972,106211676.43,27326.0,2016
+National,National,Trulicity,Dulaglutide,33729,357905,269275335.41,79897.0,2016
+National,National,Victoza 2-Pak,Liraglutide,54205,384611,218362681.62,99404.0,2016
+National,National,Victoza 3-Pak,Liraglutide,71450,815393,784512789.31,183878.0,2016
+State,California,Bydureon,Exenatide Microspheres,1136,8181,5940118.26,1675.0,2016
+State,California,Bydureon Pen,Exenatide Microspheres,2293,21909,15129721.84,5054.0,2016
+State,California,Byetta,Exenatide,1644,9245,7567975.31,2032.0,2016
+State,California,Trulicity,Dulaglutide,2217,29932,21479583.9,6220.0,2016
+State,California,Victoza 2-Pak,Liraglutide,3708,29461,16342961.33,7229.0,2016
+State,California,Victoza 3-Pak,Liraglutide,4970,62958,57571200.04,13506.0,2016
+State,Florida,Bydureon,Exenatide Microspheres,828,4872,3722489.07,1197.0,2016
+State,Florida,Bydureon Pen,Exenatide Microspheres,1752,15896,11639859.54,4138.0,2016
+State,Florida,Byetta,Exenatide,1252,5832,5112689.17,1457.0,2016
+State,Florida,Trulicity,Dulaglutide,2025,22633,17978375.94,5581.0,2016
+State,Florida,Victoza 2-Pak,Liraglutide,3340,23401,13975481.95,6572.0,2016
+State,Florida,Victoza 3-Pak,Liraglutide,4288,45284,46182099.91,11629.0,2016
+State,Massachusetts,Bydureon,Exenatide Microspheres,233,1470,1108566.2,309.0,2016
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,527,4869,3336704.61,1019.0,2016
+State,Massachusetts,Byetta,Exenatide,500,2984,2418340.46,654.0,2016
+State,Massachusetts,Trulicity,Dulaglutide,780,11584,8426596.68,2324.0,2016
+State,Massachusetts,Victoza 2-Pak,Liraglutide,911,6026,3489828.54,1581.0,2016
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1156,12175,12206266.32,2834.0,2016
+State,Texas,Bydureon,Exenatide Microspheres,1279,7761,5742170.87,1856.0,2016
+State,Texas,Bydureon Pen,Exenatide Microspheres,2429,20773,15351020.25,5305.0,2016
+State,Texas,Byetta,Exenatide,1587,8065,6841048.46,1889.0,2016
+State,Texas,Trulicity,Dulaglutide,3006,32139,24831752.63,7987.0,2016
+State,Texas,Victoza 2-Pak,Liraglutide,4487,34978,20499569.07,9924.0,2016
+State,Texas,Victoza 3-Pak,Liraglutide,5555,66787,66084676.82,16499.0,2016
+National,National,Adlyxin,Lixisenatide,8,28,24669.45,13.0,2017
+National,National,Bydureon,Exenatide Microspheres,12051,69973,58939311.77,14553.0,2017
+National,National,Bydureon Bcise,Exenatide Microspheres,83,93,92313.54,93.0,2017
+National,National,Bydureon Pen,Exenatide Microspheres,36415,322702,263003841.42,67493.0,2017
+National,National,Byetta,Exenatide,19787,105273,101889463.72,21728.0,2017
+National,National,Saxenda,Liraglutide,3,13,13671.0,,2017
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,2623,8615,6182094.0,3486.0,2017
+National,National,Trulicity,Dulaglutide,59941,812080,698497167.1,160970.0,2017
+National,National,Victoza 2-Pak,Liraglutide,60160,416648,264692916.45,109945.0,2017
+National,National,Victoza 3-Pak,Liraglutide,81859,950191,1030321793.1,214412.0,2017
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,1006,2827,2924464.99,1363.0,2017
+State,California,Bydureon,Exenatide Microspheres,949,6356,5265606.7,1263.0,2017
+State,California,Bydureon Pen,Exenatide Microspheres,2959,29942,23561570.29,6177.0,2017
+State,California,Byetta,Exenatide,1452,8153,7507499.18,1671.0,2017
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,266,991,635540.74,390.0,2017
+State,California,Trulicity,Dulaglutide,4126,67533,55494630.2,12883.0,2017
+State,California,Victoza 2-Pak,Liraglutide,3997,28736,18145771.97,7568.0,2017
+State,California,Victoza 3-Pak,Liraglutide,5644,70920,73640116.47,15503.0,2017
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,133,565,519591.91,252.0,2017
+State,Florida,Bydureon,Exenatide Microspheres,661,3768,3302296.19,874.0,2017
+State,Florida,Bydureon Pen,Exenatide Microspheres,2138,20467,17122808.27,4656.0,2017
+State,Florida,Byetta,Exenatide,1037,4712,4751403.56,1101.0,2017
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,149,441,343635.12,207.0,2017
+State,Florida,Trulicity,Dulaglutide,3604,47466,44015881.65,10499.0,2017
+State,Florida,Victoza 2-Pak,Liraglutide,3497,23754,15977785.24,6710.0,2017
+State,Florida,Victoza 3-Pak,Liraglutide,4850,50518,58600193.14,13059.0,2017
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,30,67,81744.66,43.0,2017
+State,Massachusetts,Bydureon,Exenatide Microspheres,207,1289,1065760.69,249.0,2017
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,597,5671,4417120.4,1107.0,2017
+State,Massachusetts,Byetta,Exenatide,435,2403,2276491.23,505.0,2017
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,27,135,91294.97,38.0,2017
+State,Massachusetts,Trulicity,Dulaglutide,1599,28579,23629900.24,5093.0,2017
+State,Massachusetts,Victoza 2-Pak,Liraglutide,1044,6488,4148193.17,1668.0,2017
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1446,15300,17436086.48,3484.0,2017
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,16,29,34799.82,17.0,2017
+State,Texas,Bydureon,Exenatide Microspheres,1156,6277,5476000.81,1470.0,2017
+State,Texas,Bydureon Bcise,Exenatide Microspheres,10,13,11618.16,13.0,2017
+State,Texas,Bydureon Pen,Exenatide Microspheres,3181,30462,26336543.19,7114.0,2017
+State,Texas,Byetta,Exenatide,1388,6925,6981223.59,1528.0,2017
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,267,786,575250.04,364.0,2017
+State,Texas,Trulicity,Dulaglutide,4964,68295,62775918.87,15238.0,2017
+State,Texas,Victoza 2-Pak,Liraglutide,4964,37153,24896307.24,10848.0,2017
+State,Texas,Victoza 3-Pak,Liraglutide,6432,79955,90123596.43,19671.0,2017
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,65,166,190113.73,87.0,2017
+National,National,Adlyxin,Lixisenatide,18,70,63298.03,26.0,2018
+National,National,Bydureon,Exenatide Microspheres,10026,52156,47508054.33,11409.0,2018
+National,National,Bydureon Bcise,Exenatide Microspheres,19117,124527,111943128.58,38365.0,2018
+National,National,Bydureon Pen,Exenatide Microspheres,39612,300185,270907117.6,64709.0,2018
+National,National,Byetta,Exenatide,15166,73660,79555828.72,15901.0,2018
+National,National,Ozempic,Semaglutide,13608,60478,56808669.95,25803.0,2018
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,8399,43813,33846705.54,13039.0,2018
+National,National,Trulicity,Dulaglutide,88681,1383442,1360380669.9,263606.0,2018
+National,National,Victoza 2-Pak,Liraglutide,68373,473167,333749959.48,125447.0,2018
+National,National,Victoza 3-Pak,Liraglutide,93690,1112718,1341386243.0,250104.0,2018
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,4962,25190,26747365.5,7471.0,2018
+State,California,Bydureon,Exenatide Microspheres,818,4610,4034407.31,996.0,2018
+State,California,Bydureon Bcise,Exenatide Microspheres,1525,11432,9807946.61,3421.0,2018
+State,California,Bydureon Pen,Exenatide Microspheres,3234,26377,22929250.59,5685.0,2018
+State,California,Byetta,Exenatide,1129,5613,5741340.21,1250.0,2018
+State,California,Ozempic,Semaglutide,937,5207,4643543.07,2084.0,2018
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,715,4867,3408145.36,1361.0,2018
+State,California,Trulicity,Dulaglutide,6264,116488,109856669.57,21341.0,2018
+State,California,Victoza 2-Pak,Liraglutide,4608,32568,22627076.92,8637.0,2018
+State,California,Victoza 3-Pak,Liraglutide,6565,80803,93772704.69,17928.0,2018
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,485,3884,3866372.48,1022.0,2018
+State,Florida,Bydureon,Exenatide Microspheres,616,2938,2754082.04,741.0,2018
+State,Florida,Bydureon Bcise,Exenatide Microspheres,1203,7870,7592389.89,2681.0,2018
+State,Florida,Bydureon Pen,Exenatide Microspheres,2367,17001,16282307.59,4130.0,2018
+State,Florida,Byetta,Exenatide,842,3616,4035013.77,891.0,2018
+State,Florida,Ozempic,Semaglutide,913,4021,3941918.45,1885.0,2018
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,541,2872,2504449.85,947.0,2018
+State,Florida,Trulicity,Dulaglutide,5074,70561,76929781.91,15790.0,2018
+State,Florida,Victoza 2-Pak,Liraglutide,3819,25475,19446864.58,7291.0,2018
+State,Florida,Victoza 3-Pak,Liraglutide,5373,56724,74043431.24,14777.0,2018
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,221,953,1214238.26,367.0,2018
+State,Massachusetts,Bydureon,Exenatide Microspheres,161,816,750884.43,185.0,2018
+State,Massachusetts,Bydureon Bcise,Exenatide Microspheres,146,925,817657.09,257.0,2018
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,595,4221,3781922.12,861.0,2018
+State,Massachusetts,Byetta,Exenatide,301,1580,1674682.13,339.0,2018
+State,Massachusetts,Ozempic,Semaglutide,221,1161,1090678.02,469.0,2018
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,83,429,326993.62,120.0,2018
+State,Massachusetts,Trulicity,Dulaglutide,2606,53108,50627223.21,9221.0,2018
+State,Massachusetts,Victoza 2-Pak,Liraglutide,1166,6767,4791245.73,1813.0,2018
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1690,18487,23227636.36,4198.0,2018
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,75,341,401236.09,107.0,2018
+State,Texas,Bydureon,Exenatide Microspheres,937,4569,4323669.48,1127.0,2018
+State,Texas,Bydureon Bcise,Exenatide Microspheres,2002,14162,13783346.5,4843.0,2018
+State,Texas,Bydureon Pen,Exenatide Microspheres,3467,28210,27621461.68,6852.0,2018
+State,Texas,Byetta,Exenatide,1048,4678,5108278.7,1077.0,2018
+State,Texas,Ozempic,Semaglutide,1040,4514,4290668.93,2097.0,2018
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,889,4521,3645882.99,1497.0,2018
+State,Texas,Trulicity,Dulaglutide,7022,108346,116501878.47,23969.0,2018
+State,Texas,Victoza 2-Pak,Liraglutide,5471,40440,30700054.32,12029.0,2018
+State,Texas,Victoza 3-Pak,Liraglutide,7260,92376,117330261.77,22956.0,2018
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,400,1886,2199164.94,670.0,2018
+National,National,Adlyxin,Lixisenatide,20,73,60595.43,25.0,2019
+National,National,Bydureon,Exenatide Microspheres,2535,4320,3937362.05,2668.0,2019
+National,National,Bydureon Bcise,Exenatide Microspheres,26469,220801,215456403.07,50187.0,2019
+National,National,Bydureon Pen,Exenatide Microspheres,39967,279912,274062421.41,56689.0,2019
+National,National,Byetta,Exenatide,11658,52880,61401577.13,11574.0,2019
+National,National,Ozempic,Semaglutide,49101,523451,552347407.77,142474.0,2019
+National,National,Rybelsus,Semaglutide,277,400,367221.8,308.0,2019
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,13797,98942,80347456.06,23488.0,2019
+National,National,Trulicity,Dulaglutide,119176,2138205,2272624470.8,392893.0,2019
+National,National,Victoza 2-Pak,Liraglutide,70952,457304,367032512.59,120749.0,2019
+National,National,Victoza 3-Pak,Liraglutide,100417,1120826,1526775837.9,248598.0,2019
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,8129,51066,56372928.04,12362.0,2019
+State,California,Bydureon,Exenatide Microspheres,226,453,392347.12,249.0,2019
+State,California,Bydureon Bcise,Exenatide Microspheres,2148,20502,19229611.51,4662.0,2019
+State,California,Bydureon Pen,Exenatide Microspheres,3376,24569,23249339.02,5044.0,2019
+State,California,Byetta,Exenatide,866,4126,4563263.29,884.0,2019
+State,California,Ozempic,Semaglutide,3375,42655,43046369.73,11362.0,2019
+State,California,Rybelsus,Semaglutide,41,58,53959.73,45.0,2019
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,1069,9670,7184025.66,2194.0,2019
+State,California,Trulicity,Dulaglutide,8827,182191,183575290.5,32487.0,2019
+State,California,Victoza 2-Pak,Liraglutide,4772,30668,24112708.87,8120.0,2019
+State,California,Victoza 3-Pak,Liraglutide,6928,78705,103049388.71,17197.0,2019
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,689,6515,6448720.2,1487.0,2019
+State,Florida,Bydureon,Exenatide Microspheres,144,243,252946.35,156.0,2019
+State,Florida,Bydureon Bcise,Exenatide Microspheres,1677,14334,14835595.67,3612.0,2019
+State,Florida,Bydureon Pen,Exenatide Microspheres,2263,14894,15404998.75,3451.0,2019
+State,Florida,Byetta,Exenatide,695,2991,3510056.41,694.0,2019
+State,Florida,Ozempic,Semaglutide,3120,33641,38411671.52,10096.0,2019
+State,Florida,Rybelsus,Semaglutide,16,27,28682.68,18.0,2019
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,853,6711,6024010.47,1793.0,2019
+State,Florida,Trulicity,Dulaglutide,6842,110282,127593731.79,23823.0,2019
+State,Florida,Victoza 2-Pak,Liraglutide,3710,22905,19605577.52,6440.0,2019
+State,Florida,Victoza 3-Pak,Liraglutide,5592,53635,79170670.63,13739.0,2019
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,424,2246,2765180.31,659.0,2019
+State,Massachusetts,Bydureon,Exenatide Microspheres,40,59,53029.87,39.0,2019
+State,Massachusetts,Bydureon Bcise,Exenatide Microspheres,216,1665,1622491.78,381.0,2019
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,600,4037,3878178.39,799.0,2019
+State,Massachusetts,Byetta,Exenatide,242,1160,1353246.41,249.0,2019
+State,Massachusetts,Ozempic,Semaglutide,887,10832,11370563.12,2659.0,2019
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,115,728,624266.41,166.0,2019
+State,Massachusetts,Trulicity,Dulaglutide,3688,83474,85067373.11,14102.0,2019
+State,Massachusetts,Victoza 2-Pak,Liraglutide,1209,6656,5327302.63,1767.0,2019
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1853,18929,26584844.71,4225.0,2019
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,111,680,818241.99,165.0,2019
+State,Texas,Bydureon,Exenatide Microspheres,242,423,390713.11,263.0,2019
+State,Texas,Bydureon Bcise,Exenatide Microspheres,2702,24593,26243042.06,6254.0,2019
+State,Texas,Bydureon Pen,Exenatide Microspheres,3306,24033,26157374.86,5419.0,2019
+State,Texas,Byetta,Exenatide,779,3114,3686251.93,756.0,2019
+State,Texas,Ozempic,Semaglutide,3941,45631,50357292.8,13780.0,2019
+State,Texas,Rybelsus,Semaglutide,19,27,24557.68,20.0,2019
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,1431,10120,8742658.7,2640.0,2019
+State,Texas,Trulicity,Dulaglutide,9153,167838,196824903.15,35936.0,2019
+State,Texas,Victoza 2-Pak,Liraglutide,5548,35868,31608083.46,10823.0,2019
+State,Texas,Victoza 3-Pak,Liraglutide,7691,90788,131997458.13,22446.0,2019
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,728,4401,5125069.75,1205.0,2019
+National,National,Adlyxin,Lixisenatide,20,71,66455.6,24.0,2020
+National,National,Bydureon,Exenatide Microspheres,90,131,92989.57,91.0,2020
+National,National,Bydureon Bcise,Exenatide Microspheres,28125,245720,266142587.93,49685.0,2020
+National,National,Bydureon Pen,Exenatide Microspheres,34633,229023,241679286.58,43619.0,2020
+National,National,Byetta,Exenatide,8826,39793,47676631.52,8494.0,2020
+National,National,Ozempic,Semaglutide,80177,1203976,1455600111.1,269621.0,2020
+National,National,Rybelsus,Semaglutide,17089,68082,73433442.88,27820.0,2020
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,16975,137170,121384649.58,29253.0,2020
+National,National,Trulicity,Dulaglutide,143151,2822715,3284364934.7,497244.0,2020
+National,National,Victoza 2-Pak,Liraglutide,66815,400568,349435408.84,101640.0,2020
+National,National,Victoza 3-Pak,Liraglutide,101296,1040449,1545664056.9,224750.0,2020
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,8827,59167,71903623.83,12234.0,2020
+State,California,Bydureon Bcise,Exenatide Microspheres,2211,22680,23879168.07,4457.0,2020
+State,California,Bydureon Pen,Exenatide Microspheres,2723,17759,18282800.49,3454.0,2020
+State,California,Byetta,Exenatide,635,2746,3291481.22,630.0,2020
+State,California,Ozempic,Semaglutide,5611,92146,109145603.56,20008.0,2020
+State,California,Rybelsus,Semaglutide,1479,8236,8959049.31,3218.0,2020
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,1252,12293,9946287.33,2511.0,2020
+State,California,Trulicity,Dulaglutide,11290,244996,275193765.06,41886.0,2020
+State,California,Victoza 2-Pak,Liraglutide,4933,29448,25161657.32,7594.0,2020
+State,California,Victoza 3-Pak,Liraglutide,7219,71665,104839585.25,15543.0,2020
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,740,7130,7774330.64,1355.0,2020
+State,Florida,Bydureon Bcise,Exenatide Microspheres,1860,16298,18132661.35,3648.0,2020
+State,Florida,Bydureon Pen,Exenatide Microspheres,2096,13343,14456381.07,2864.0,2020
+State,Florida,Byetta,Exenatide,529,2256,2780753.45,501.0,2020
+State,Florida,Ozempic,Semaglutide,5230,78481,102818903.01,20097.0,2020
+State,Florida,Rybelsus,Semaglutide,1300,5160,5826098.17,2196.0,2020
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,1175,10550,9885618.63,2563.0,2020
+State,Florida,Trulicity,Dulaglutide,8306,146948,182402402.13,29694.0,2020
+State,Florida,Victoza 2-Pak,Liraglutide,3309,17929,16589369.91,4827.0,2020
+State,Florida,Victoza 3-Pak,Liraglutide,5420,46787,75099193.81,11523.0,2020
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,489,2939,3936032.43,742.0,2020
+State,Massachusetts,Bydureon Bcise,Exenatide Microspheres,227,1724,1889592.38,349.0,2020
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,487,3281,3321999.94,579.0,2020
+State,Massachusetts,Byetta,Exenatide,175,800,1000907.78,176.0,2020
+State,Massachusetts,Ozempic,Semaglutide,1481,22317,28306366.35,4691.0,2020
+State,Massachusetts,Rybelsus,Semaglutide,200,674,725655.78,278.0,2020
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,150,1062,967246.3,208.0,2020
+State,Massachusetts,Trulicity,Dulaglutide,4449,108844,121530613.88,17559.0,2020
+State,Massachusetts,Victoza 2-Pak,Liraglutide,1063,5514,4693112.69,1407.0,2020
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1842,17188,26433092.26,3732.0,2020
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,133,723,989842.41,160.0,2020
+State,Texas,Bydureon Bcise,Exenatide Microspheres,2840,26916,32443000.22,6227.0,2020
+State,Texas,Bydureon Pen,Exenatide Microspheres,2896,19176,22607031.0,4225.0,2020
+State,Texas,Byetta,Exenatide,565,2387,2917540.46,530.0,2020
+State,Texas,Ozempic,Semaglutide,6513,107947,138217931.47,26602.0,2020
+State,Texas,Rybelsus,Semaglutide,1349,5096,5712749.67,2276.0,2020
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,1712,13692,13032340.53,3218.0,2020
+State,Texas,Trulicity,Dulaglutide,10645,218796,277980328.82,43871.0,2020
+State,Texas,Victoza 2-Pak,Liraglutide,5092,29038,27999826.28,8539.0,2020
+State,Texas,Victoza 3-Pak,Liraglutide,7716,82334,129997251.59,19588.0,2020
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,792,5195,6742874.69,1195.0,2020
+National,National,Adlyxin,Lixisenatide,29,116,107206.69,27.0,2021
+National,National,Bydureon Bcise,Exenatide Microspheres,41011,316105,379150013.15,66295.0,2021
+National,National,Bydureon Pen,Exenatide Microspheres,21170,54849,61049405.31,26390.0,2021
+National,National,Byetta,Exenatide,6672,28345,37987905.49,6282.0,2021
+National,National,Ozempic,Semaglutide,122583,2015882,2621325769.7,458557.0,2021
+National,National,Rybelsus,Semaglutide,51780,367757,454460613.28,108200.0,2021
+National,National,Saxenda,Liraglutide,5,27,28734.51,,2021
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,20009,163582,165607680.64,36416.0,2021
+National,National,Trulicity,Dulaglutide,171698,3703271,4701027070.3,663687.0,2021
+National,National,Victoza 2-Pak,Liraglutide,64452,349770,334803257.14,91581.0,2021
+National,National,Victoza 3-Pak,Liraglutide,99242,884808,1422098751.3,200477.0,2021
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,8789,54224,75751547.22,11472.0,2021
+State,California,Adlyxin,Lixisenatide,6,12,9552.68,,2021
+State,California,Bydureon Bcise,Exenatide Microspheres,3017,24875,29327152.58,5183.0,2021
+State,California,Bydureon Pen,Exenatide Microspheres,1567,4043,4382179.37,1895.0,2021
+State,California,Byetta,Exenatide,456,1983,2644032.5,431.0,2021
+State,California,Ozempic,Semaglutide,9032,147256,183162964.18,33240.0,2021
+State,California,Rybelsus,Semaglutide,4533,43110,53330787.01,12633.0,2021
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,1417,13230,12226040.63,2893.0,2021
+State,California,Trulicity,Dulaglutide,14086,323277,395589714.59,56988.0,2021
+State,California,Victoza 2-Pak,Liraglutide,5161,29060,27653880.69,7713.0,2021
+State,California,Victoza 3-Pak,Liraglutide,7205,59933,93425449.43,13754.0,2021
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,715,6116,7585240.2,1193.0,2021
+State,Florida,Bydureon Bcise,Exenatide Microspheres,2649,20505,24934341.76,4727.0,2021
+State,Florida,Bydureon Pen,Exenatide Microspheres,1325,3667,4080913.89,1754.0,2021
+State,Florida,Byetta,Exenatide,445,1849,2402464.32,410.0,2021
+State,Florida,Ozempic,Semaglutide,8058,131444,182016357.95,33858.0,2021
+State,Florida,Rybelsus,Semaglutide,3542,24019,31272801.27,7779.0,2021
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,1503,13783,14596086.18,3460.0,2021
+State,Florida,Trulicity,Dulaglutide,10322,193284,257394936.63,39584.0,2021
+State,Florida,Victoza 2-Pak,Liraglutide,3158,14991,15220754.22,4206.0,2021
+State,Florida,Victoza 3-Pak,Liraglutide,5156,36998,64228421.0,9648.0,2021
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,471,2812,4198974.13,678.0,2021
+State,Massachusetts,Bydureon Bcise,Exenatide Microspheres,456,2908,3512470.4,627.0,2021
+State,Massachusetts,Bydureon Pen,Exenatide Microspheres,313,771,827122.66,364.0,2021
+State,Massachusetts,Byetta,Exenatide,144,559,827194.56,136.0,2021
+State,Massachusetts,Ozempic,Semaglutide,2432,36739,47055807.29,7880.0,2021
+State,Massachusetts,Rybelsus,Semaglutide,795,4889,5723260.91,1392.0,2021
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,162,1157,1174436.73,237.0,2021
+State,Massachusetts,Trulicity,Dulaglutide,5414,149442,179555280.7,24779.0,2021
+State,Massachusetts,Victoza 2-Pak,Liraglutide,1015,4945,4678908.23,1318.0,2021
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1786,13924,23216154.58,3321.0,2021
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,115,585,935966.99,141.0,2021
+State,Texas,Bydureon Bcise,Exenatide Microspheres,3850,32545,44936300.07,8018.0,2021
+State,Texas,Bydureon Pen,Exenatide Microspheres,1817,4777,5862710.23,2486.0,2021
+State,Texas,Byetta,Exenatide,443,1773,2418129.78,413.0,2021
+State,Texas,Ozempic,Semaglutide,9780,176688,247316183.18,45415.0,2021
+State,Texas,Rybelsus,Semaglutide,4271,30681,40205422.41,10354.0,2021
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,2064,15632,17178683.37,3924.0,2021
+State,Texas,Trulicity,Dulaglutide,12375,271316,378864408.76,55628.0,2021
+State,Texas,Victoza 2-Pak,Liraglutide,4827,24211,25758907.58,7405.0,2021
+State,Texas,Victoza 3-Pak,Liraglutide,7603,67888,116893654.73,17283.0,2021
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,780,4694,6950880.11,1117.0,2021
+National,National,Adlyxin,Lixisenatide,25,68,55722.61,23.0,2022
+National,National,Bydureon Bcise,Exenatide Microspheres,38334,276996,354897187.42,54535.0,2022
+National,National,Bydureon Pen,Exenatide Microspheres,372,648,606900.63,363.0,2022
+National,National,Byetta,Exenatide,5163,19590,27500961.16,4685.0,2022
+National,National,Mounjaro,Tirzepatide,30007,121050,143983402.91,54187.0,2022
+National,National,Ozempic,Semaglutide,179831,3410067,4627113505.4,780031.0,2022
+National,National,Rybelsus,Semaglutide,81128,686142,974639034.55,184563.0,2022
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,23590,198032,215897314.2,44686.0,2022
+National,National,Trulicity,Dulaglutide,199514,4609369,6223345591.8,839891.0,2022
+National,National,Victoza 2-Pak,Liraglutide,61350,308227,319083237.54,82751.0,2022
+National,National,Victoza 3-Pak,Liraglutide,94189,723898,1238345054.8,167144.0,2022
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,8514,50551,77981109.71,10868.0,2022
+State,California,Adlyxin,Lixisenatide,5,14,9632.45,,2022
+State,California,Bydureon Bcise,Exenatide Microspheres,2760,20394,25620949.22,3989.0,2022
+State,California,Bydureon Pen,Exenatide Microspheres,35,78,69959.57,34.0,2022
+State,California,Byetta,Exenatide,357,1388,1906606.06,329.0,2022
+State,California,Mounjaro,Tirzepatide,1635,7306,8682424.23,3213.0,2022
+State,California,Ozempic,Semaglutide,14822,259342,333692454.08,60088.0,2022
+State,California,Rybelsus,Semaglutide,7745,89822,125307548.39,24282.0,2022
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,1648,14558,14172811.11,3173.0,2022
+State,California,Trulicity,Dulaglutide,16458,390187,509972377.53,69995.0,2022
+State,California,Victoza 2-Pak,Liraglutide,5672,32803,33184351.43,9704.0,2022
+State,California,Victoza 3-Pak,Liraglutide,7193,50361,82597234.09,12281.0,2022
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,696,5541,7608569.71,1102.0,2022
+State,Florida,Bydureon Bcise,Exenatide Microspheres,2510,17896,23128341.68,3870.0,2022
+State,Florida,Bydureon Pen,Exenatide Microspheres,25,33,32359.39,24.0,2022
+State,Florida,Byetta,Exenatide,356,1337,1726455.69,314.0,2022
+State,Florida,Mounjaro,Tirzepatide,2185,7859,9666620.2,3799.0,2022
+State,Florida,Ozempic,Semaglutide,12140,219489,313086269.61,56473.0,2022
+State,Florida,Rybelsus,Semaglutide,5502,43878,65393204.0,13256.0,2022
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,1918,18231,20270704.01,4557.0,2022
+State,Florida,Trulicity,Dulaglutide,12381,251274,350061351.4,52494.0,2022
+State,Florida,Victoza 2-Pak,Liraglutide,2934,12558,14012444.02,3590.0,2022
+State,Florida,Victoza 3-Pak,Liraglutide,4659,27823,51487569.82,7457.0,2022
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,512,2764,4395613.46,654.0,2022
+State,Massachusetts,Bydureon Bcise,Exenatide Microspheres,464,2723,3437805.55,594.0,2022
+State,Massachusetts,Byetta,Exenatide,111,376,587277.12,103.0,2022
+State,Massachusetts,Mounjaro,Tirzepatide,350,1846,2241341.79,760.0,2022
+State,Massachusetts,Ozempic,Semaglutide,3700,59123,79361556.52,12864.0,2022
+State,Massachusetts,Rybelsus,Semaglutide,1448,10077,13518504.09,2637.0,2022
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,181,1093,1199990.02,253.0,2022
+State,Massachusetts,Trulicity,Dulaglutide,6419,192601,246786941.17,32639.0,2022
+State,Massachusetts,Victoza 2-Pak,Liraglutide,1018,4426,4590224.47,1256.0,2022
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1631,10881,19363296.65,2707.0,2022
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,93,550,844813.89,121.0,2022
+State,Texas,Bydureon Bcise,Exenatide Microspheres,3721,30115,44853619.54,7169.0,2022
+State,Texas,Bydureon Pen,Exenatide Microspheres,26,44,40519.51,26.0,2022
+State,Texas,Byetta,Exenatide,360,1301,1857634.43,331.0,2022
+State,Texas,Mounjaro,Tirzepatide,3272,13197,15960090.2,6197.0,2022
+State,Texas,Ozempic,Semaglutide,14294,303628,440258878.06,78081.0,2022
+State,Texas,Rybelsus,Semaglutide,6547,57606,87545912.35,17554.0,2022
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,2398,18877,22071030.21,4826.0,2022
+State,Texas,Trulicity,Dulaglutide,14315,321098,478001715.11,67689.0,2022
+State,Texas,Victoza 2-Pak,Liraglutide,4541,21027,24645728.62,6455.0,2022
+State,Texas,Victoza 3-Pak,Liraglutide,7211,54564,100665002.93,14148.0,2022
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,763,4972,7923296.68,1184.0,2022
+National,National,Bydureon Bcise,Exenatide Microspheres,34075,212648,283873481.3,45828.0,2023
+National,National,Bydureon Pen,Exenatide Microspheres,45,64,60841.05,45.0,2023
+National,National,Byetta,Exenatide,3739,14038,20638539.23,3394.0,2023
+National,National,Mounjaro,Tirzepatide,118860,1820883,2360646240.6,370074.0,2023
+National,National,Ozempic,Semaglutide,254476,6925667,9190971977.9,1463887.0,2023
+National,National,Rybelsus,Semaglutide,114075,1074653,1665314555.5,285571.0,2023
+National,National,Saxenda,Liraglutide,9,26,33945.96,,2023
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,27736,263697,302864484.83,59542.0,2023
+National,National,Trulicity,Dulaglutide,219878,5313751,7360917528.3,938286.0,2023
+National,National,Victoza 2-Pak,Liraglutide,60261,293350,317082195.09,83737.0,2023
+National,National,Victoza 3-Pak,Liraglutide,86382,574049,1004329415.1,142153.0,2023
+National,National,Wegovy,Semaglutide,46,142,199773.59,47.0,2023
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,9131,54309,91402886.85,12904.0,2023
+State,California,Bydureon Bcise,Exenatide Microspheres,2420,15208,19879111.95,3248.0,2023
+State,California,Bydureon Pen,Exenatide Microspheres,8,16,12770.94,,2023
+State,California,Byetta,Exenatide,270,1014,1416959.62,242.0,2023
+State,California,Mounjaro,Tirzepatide,7329,98939,126633725.05,20341.0,2023
+State,California,Ozempic,Semaglutide,24738,580422,711244425.85,125459.0,2023
+State,California,Rybelsus,Semaglutide,11403,139389,214095280.22,36635.0,2023
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,1818,16534,17270217.1,3753.0,2023
+State,California,Trulicity,Dulaglutide,18284,425850,579880741.9,75607.0,2023
+State,California,Victoza 2-Pak,Liraglutide,6248,41026,41874682.34,12402.0,2023
+State,California,Victoza 3-Pak,Liraglutide,6990,43110,71081948.25,11880.0,2023
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,666,4625,7034650.5,1000.0,2023
+State,Florida,Bydureon Bcise,Exenatide Microspheres,2279,14102,18232926.57,3299.0,2023
+State,Florida,Byetta,Exenatide,241,899,1259738.58,210.0,2023
+State,Florida,Mounjaro,Tirzepatide,8986,132381,174262914.25,28314.0,2023
+State,Florida,Ozempic,Semaglutide,17368,469207,626730691.5,108872.0,2023
+State,Florida,Rybelsus,Semaglutide,8016,72562,116902515.78,22089.0,2023
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,2343,24838,29176765.1,6048.0,2023
+State,Florida,Trulicity,Dulaglutide,13791,297335,414478213.92,57909.0,2023
+State,Florida,Victoza 2-Pak,Liraglutide,2625,10645,12403563.61,3194.0,2023
+State,Florida,Victoza 3-Pak,Liraglutide,3967,20100,38473819.44,5755.0,2023
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,510,3041,5317348.96,750.0,2023
+State,Massachusetts,Bydureon Bcise,Exenatide Microspheres,494,2393,3225497.19,623.0,2023
+State,Massachusetts,Byetta,Exenatide,90,302,483253.66,80.0,2023
+State,Massachusetts,Mounjaro,Tirzepatide,2100,24717,32572475.76,5344.0,2023
+State,Massachusetts,Ozempic,Semaglutide,5981,120467,155817938.34,25320.0,2023
+State,Massachusetts,Rybelsus,Semaglutide,2155,15997,23530319.97,4131.0,2023
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,198,1602,1812093.46,371.0,2023
+State,Massachusetts,Trulicity,Dulaglutide,7156,233034,309270912.23,38753.0,2023
+State,Massachusetts,Victoza 2-Pak,Liraglutide,995,4290,4645128.63,1255.0,2023
+State,Massachusetts,Victoza 3-Pak,Liraglutide,1415,8138,14519103.25,2204.0,2023
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,122,665,1171470.56,190.0,2023
+State,Texas,Bydureon Bcise,Exenatide Microspheres,3355,24563,39239531.98,6256.0,2023
+State,Texas,Byetta,Exenatide,248,908,1353067.73,233.0,2023
+State,Texas,Mounjaro,Tirzepatide,11413,188066,250130963.58,40202.0,2023
+State,Texas,Ozempic,Semaglutide,19513,639066,891207984.79,146697.0,2023
+State,Texas,Rybelsus,Semaglutide,9218,90622,148130212.2,26948.0,2023
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,2817,26309,31661944.25,6547.0,2023
+State,Texas,Trulicity,Dulaglutide,15408,344310,524043880.03,70728.0,2023
+State,Texas,Victoza 2-Pak,Liraglutide,4282,18350,22191072.52,5721.0,2023
+State,Texas,Victoza 3-Pak,Liraglutide,6462,42066,80039208.76,11532.0,2023
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,794,5523,9352113.45,1406.0,2023
+National,National,Bydureon Bcise,Exenatide Microspheres,29951,178845,215268333.69,38039.0,2024
+National,National,Byetta,Exenatide,3275,11706,15862661.99,3041.0,2024
+National,National,Liraglutide,Liraglutide,18209,62242,48084632.4,24400.0,2024
+National,National,Mounjaro,Tirzepatide,194653,5103556,6334739184.5,894243.0,2024
+National,National,Ozempic,Semaglutide,286517,10413554,12965808790.0,1951892.0,2024
+National,National,Rybelsus,Semaglutide,125776,1251182,1889261890.8,309850.0,2024
+National,National,Soliqua 100-33,Insulin Glargine/Lixisenatide,29391,273306,300070756.6,59452.0,2024
+National,National,Trulicity,Dulaglutide,216578,4303409,5452031863.5,788414.0,2024
+National,National,Victoza 2-Pak,Liraglutide,31874,108485,77803678.74,41111.0,2024
+National,National,Victoza 3-Pak,Liraglutide,47428,181011,203005402.52,62732.0,2024
+National,National,Wegovy,Semaglutide,40963,211490,301160733.76,52936.0,2024
+National,National,Xultophy 100-3.6,Insulin Degludec/Liraglutide,9260,57192,91242020.67,13670.0,2024
+National,National,Zepbound,Tirzepatide,250,353,387343.45,245.0,2024
+State,California,Bydureon Bcise,Exenatide Microspheres,1850,10695,12613401.68,2248.0,2024
+State,California,Byetta,Exenatide,175,668,867415.48,153.0,2024
+State,California,Liraglutide,Liraglutide,3789,20860,14115190.6,8197.0,2024
+State,California,Mounjaro,Tirzepatide,13750,284575,339183636.48,50447.0,2024
+State,California,Ozempic,Semaglutide,29488,1000639,1102991135.9,182601.0,2024
+State,California,Rybelsus,Semaglutide,12929,157307,229429082.82,39219.0,2024
+State,California,Soliqua 100-33,Insulin Glargine/Lixisenatide,1806,15450,15507271.72,3440.0,2024
+State,California,Trulicity,Dulaglutide,17780,323595,402627637.76,60742.0,2024
+State,California,Victoza 2-Pak,Liraglutide,4462,29226,19916534.14,8990.0,2024
+State,California,Victoza 3-Pak,Liraglutide,4409,19144,19200715.27,6504.0,2024
+State,California,Wegovy,Semaglutide,3791,18355,25749704.21,4721.0,2024
+State,California,Xultophy 100-3.6,Insulin Degludec/Liraglutide,609,4075,5691323.6,909.0,2024
+State,California,Zepbound,Tirzepatide,15,15,17997.75,15.0,2024
+State,Florida,Bydureon Bcise,Exenatide Microspheres,1826,10935,12790659.64,2460.0,2024
+State,Florida,Byetta,Exenatide,174,662,882958.68,157.0,2024
+State,Florida,Liraglutide,Liraglutide,559,1389,1177415.01,607.0,2024
+State,Florida,Mounjaro,Tirzepatide,14495,395239,494122272.14,72267.0,2024
+State,Florida,Ozempic,Semaglutide,19356,721821,910516982.33,145040.0,2024
+State,Florida,Rybelsus,Semaglutide,8702,81349,130012444.82,22835.0,2024
+State,Florida,Soliqua 100-33,Insulin Glargine/Lixisenatide,2587,24954,28573282.59,5916.0,2024
+State,Florida,Trulicity,Dulaglutide,13283,215390,275091486.53,43450.0,2024
+State,Florida,Victoza 2-Pak,Liraglutide,1296,3367,2634432.21,1401.0,2024
+State,Florida,Victoza 3-Pak,Liraglutide,1943,5908,7295381.56,2291.0,2024
+State,Florida,Wegovy,Semaglutide,2447,12584,18081331.73,3350.0,2024
+State,Florida,Xultophy 100-3.6,Insulin Degludec/Liraglutide,519,3039,5005028.81,778.0,2024
+State,Florida,Zepbound,Tirzepatide,18,27,28695.4,15.0,2024
+State,Massachusetts,Bydureon Bcise,Exenatide Microspheres,698,3496,3899075.5,929.0,2024
+State,Massachusetts,Byetta,Exenatide,55,185,276695.58,50.0,2024
+State,Massachusetts,Liraglutide,Liraglutide,302,742,607645.42,324.0,2024
+State,Massachusetts,Mounjaro,Tirzepatide,4629,93292,113849610.1,17097.0,2024
+State,Massachusetts,Ozempic,Semaglutide,6970,199467,242621393.89,36878.0,2024
+State,Massachusetts,Rybelsus,Semaglutide,2451,19192,28384943.57,4648.0,2024
+State,Massachusetts,Soliqua 100-33,Insulin Glargine/Lixisenatide,218,1739,1847077.38,403.0,2024
+State,Massachusetts,Trulicity,Dulaglutide,7195,194200,235943711.4,34187.0,2024
+State,Massachusetts,Victoza 2-Pak,Liraglutide,437,1181,881581.49,475.0,2024
+State,Massachusetts,Victoza 3-Pak,Liraglutide,698,2176,2511168.49,827.0,2024
+State,Massachusetts,Wegovy,Semaglutide,1906,11826,16764606.02,2913.0,2024
+State,Massachusetts,Xultophy 100-3.6,Insulin Degludec/Liraglutide,138,778,1356328.93,224.0,2024
+State,Massachusetts,Zepbound,Tirzepatide,16,20,26482.28,16.0,2024
+State,Texas,Bydureon Bcise,Exenatide Microspheres,2746,18424,26919321.59,4617.0,2024
+State,Texas,Byetta,Exenatide,214,601,866620.46,183.0,2024
+State,Texas,Liraglutide,Liraglutide,812,2000,1750091.28,875.0,2024
+State,Texas,Mounjaro,Tirzepatide,16466,491789,623959677.16,90686.0,2024
+State,Texas,Ozempic,Semaglutide,21212,912298,1179916801.4,184703.0,2024
+State,Texas,Rybelsus,Semaglutide,9954,101999,161526625.84,28093.0,2024
+State,Texas,Soliqua 100-33,Insulin Glargine/Lixisenatide,3071,27957,31678824.14,6755.0,2024
+State,Texas,Trulicity,Dulaglutide,14952,262491,368720519.64,56893.0,2024
+State,Texas,Victoza 2-Pak,Liraglutide,1657,4380,3365216.06,1842.0,2024
+State,Texas,Victoza 3-Pak,Liraglutide,2657,8331,9451822.5,3223.0,2024
+State,Texas,Wegovy,Semaglutide,2041,9114,13081350.99,2523.0,2024
+State,Texas,Xultophy 100-3.6,Insulin Degludec/Liraglutide,806,5424,8838201.98,1454.0,2024
