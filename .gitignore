@@ -2,3 +2,5 @@ data/medicare.db
 .venv/
 __pycache__/
 .mypy_cache/
+.mypy_cache/
+.DS_Store
