@@ -50,13 +50,16 @@ def render():
     years = sorted(options.get("years") or FALLBACK_YEARS)
 
     col1, col2 = st.columns(2)
-    drug = col1.selectbox("Drug", drugs, key="rank_drug")
+    drug_index = drugs.index("Ozempic") if "Ozempic" in drugs else 0
+    drug = col1.selectbox("Drug", drugs, index=drug_index, key="rank_drug")
     metric = col2.selectbox(
         "Metric", list(METRIC_LABELS), format_func=METRIC_LABELS.get, key="rank_metric"
     )
 
     col3, col4, col5 = st.columns(3)
-    start_year = col3.selectbox("From year", years[:-1], key="rank_start")
+    start_choices = years[:-1]
+    start_index = start_choices.index(2021) if 2021 in start_choices else 0
+    start_year = col3.selectbox("From year", start_choices, index=start_index, key="rank_start")
     end_choices = [y for y in years if y > start_year]
     end_year = col4.selectbox(
         "To year", end_choices, index=len(end_choices) - 1, key="rank_end"

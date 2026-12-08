@@ -50,7 +50,8 @@ def render():
 
     drugs, years = _options()
     c1, c2, c3 = st.columns(3)
-    drug = c1.selectbox("Drug", drugs, key="states_drug")
+    drug_index = drugs.index("Ozempic") if "Ozempic" in drugs else 0
+    drug = c1.selectbox("Drug", drugs, index=drug_index, key="states_drug")
     year = c2.selectbox("Year", sorted(years, reverse=True), key="states_year")
     metric = c3.selectbox("Metric", list(METRIC_LABELS), format_func=METRIC_LABELS.get, key="states_metric")
 
