@@ -14,3 +14,6 @@ app.include_router(trends.router)
 # app.include_router(states.router)
 # app.include_router(costs.router)
 # app.include_router(rankings.router)
+
+from api.routes import states
+app.include_router(states.router)
