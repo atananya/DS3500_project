@@ -1,10 +1,9 @@
 venv/
+.venv/
 __pycache__/
-<<<<<<< HEAD
-.mypy_cache/
+*.pyc
+.pytest_cache/
 .mypy_cache/
 .DS_Store
-=======
 data/raw/
 tests/test_trends.db
->>>>>>> main

@@ -3,6 +3,7 @@ import sqlite3
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 
+from api.cache import cached
 from api.db import get_connection
 
 router = APIRouter()

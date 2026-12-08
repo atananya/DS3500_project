@@ -4,6 +4,7 @@ import sqlite3
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 
+from api.cache import cached
 from api.db import get_connection
 from api.validation import TABLE, validate_state, validate_year
 
@@ -22,6 +23,7 @@ def get_db():
 
 
 @router.get("/costs")
+@cached("costs")
 def get_costs(
     year: int = Query(..., description="Data year, e.g. 2024"),
     state: str | None = Query(None, description="State name or code (e.g. Massachusetts or MA). Omit for national totals."),
