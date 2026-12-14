@@ -14,7 +14,7 @@ For a chosen year and state (or the whole country), the Cost Comparison tab show
 `GET /costs?year=2024&state=Massachusetts` returns, largest share first:
 
 ```
-[{"drug": "Ozempic", "cost_per_claim": 1216.35, "cost_per_bene": 6579.03, "share_pct": 37.57}, ...]
+[{"drug": "Ozempic", "cost_per_claim": 1216.35, "cost_per_bene": 6579.03, "share_pct": 37.39}, ...]
 ```
 
 - `state` is optional (national totals without it). It takes a name or a two-letter code in any
