@@ -56,3 +56,15 @@ Shared piece built: `data/load_data.py` builds `data/medicare.db` from the yearl
 Data: `data/medicare.db` (5,382 rows, 2014–2024) is included in the repo, so the app runs without downloading anything. To rebuild it, download the yearly CSVs from CMS "Medicare Part D Prescribers – by Geography and Drug", save them in `data/raw/` with the year at the end of each file name (e.g. `2014.csv`), and run `python data/load_data.py`.
 
 Tests (`tests/test_trends.py`): one row per year, unknown drug returns 400, bad metric returns 400, multiple drugs in any capitalization, suppressed values stay `null`, and `/options` lists the right dropdown values. Run with `python -m pytest tests/test_trends.py -v`.
+
+### Parisa Mir: Growth Rankings and Response Caching
+
+**Feature:** Growth Rankings ranks the 50 states and DC by percent change in a metric (claims, spending, beneficiaries, claims per beneficiary, or cost per claim) between two years for one GLP-1 drug. It is shown as a bar chart and sortable table in the Growth Rankings tab, served by `GET /rankings`. I also built the response cache used by every endpoint: responses are keyed on the endpoint name plus all request parameters and expire after a 10-minute TTL, since the data is read-only.
+
+- Files: `api/routes/rankings.py`, `api/cache.py`, `app/views/rankings.py`
+- Branch: `feature/growth-rankings` (PR #3)
+
+**Test cases:** `tests/test_rankings.py` (ranking order, percent-change calculation, per-beneficiary metrics, skipping suppressed and non-state rows, invalid inputs returning 400, cache hits) and `tests/test_cache.py` (cache keys, TTL expiry, hit/miss counts, eviction).
+
+Run with:
+python -m pytest tests/test_rankings.py tests/test_cache.py
