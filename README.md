@@ -33,3 +33,16 @@ counts, bad or missing year returns 400, and no data returns 404.
 
 Limitation: the data keeps pack sizes as separate drugs (Victoza 2-Pak and 3-Pak), so they appear
 as separate rows.
+
+
+### Parisa Mir: Growth Rankings and Response Caching
+
+**Feature:** Growth Rankings ranks the 50 states and DC by percent change in a metric (claims, spending, beneficiaries, claims per beneficiary, or cost per claim) between two years for one GLP-1 drug. It is shown as a bar chart and sortable table in the Growth Rankings tab, served by `GET /rankings`. I also built the response cache used by every endpoint: responses are keyed on the endpoint name plus all request parameters and expire after a 10-minute TTL, since the data is read-only.
+
+- Files: `api/routes/rankings.py`, `api/cache.py`, `app/views/rankings.py`
+- Branch: `feature/growth-rankings` (PR #3)
+
+**Test cases:** `tests/test_rankings.py` (ranking order, percent-change calculation, per-beneficiary metrics, skipping suppressed and non-state rows, invalid inputs returning 400, cache hits) and `tests/test_cache.py` (cache keys, TTL expiry, hit/miss counts, eviction).
+
+Run with:
+python -m pytest tests/test_rankings.py tests/test_cache.py
