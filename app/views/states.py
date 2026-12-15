@@ -1,4 +1,4 @@
-"""State Map tab (member B): choropleth with drug, year and metric dropdowns."""
+"""State Map tab - choropleth with drug, year and metric dropdowns."""
 import pandas as pd
 import plotly.express as px
 import requests
@@ -13,7 +13,7 @@ METRIC_LABELS = {
     "total_cost": "Total drug cost ($)",
 }
 
-# Used only if A's /options endpoint isn't available yet
+
 FALLBACK_DRUGS = ["Ozempic", "Trulicity", "Mounjaro", "Victoza", "Rybelsus", "Wegovy"]
 FALLBACK_YEARS = [2019, 2020, 2021, 2022, 2023]
 

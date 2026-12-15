@@ -1,4 +1,4 @@
-"""GET /states — one metric value per state for a given drug and year (member B)."""
+"""GET /states — one metric value per state for a given drug and year (Ananya)"""
 import sqlite3
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -8,17 +8,16 @@ from api.db import get_connection
 
 router = APIRouter()
 
-# ---- Match these to the table/columns in A's medicare.db -------------------
-# Check with:  sqlite3 data/medicare.db ".schema"
+
 TABLE = "prescriptions"
-COL_GEO_LVL = "geo_level"      # 'State' / 'National'
+COL_GEO_LVL = "geo_level"     
 COL_STATE = "state"
-COL_DRUG = "drug"              # brand name, e.g. 'Ozempic'
+COL_DRUG = "drug"            
 COL_YEAR = "year"
 COL_CLAIMS = "claims"
 COL_COST = "spending"
 COL_BENES = "beneficiaries"
-# ---------------------------------------------------------------------------
+
 
 def get_db():
     """FastAPI dependency wrapping Coco's get_connection()."""
@@ -30,7 +29,6 @@ def get_db():
         conn.close()
 
 
-# metric name -> (numerator column, denominator column or None)
 METRICS = {
     "claims_per_bene": (COL_CLAIMS, COL_BENES),
     "cost_per_bene": (COL_COST, COL_BENES),

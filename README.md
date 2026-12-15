@@ -46,3 +46,34 @@ as separate rows.
 
 Run with:
 python -m pytest tests/test_rankings.py tests/test_cache.py
+
+### State map (Ananya Ravishankar)
+
+Branch: `feature/state-map` (PR #2). Files: `api/routes/states.py`, `app/views/states.py`,
+`app/streamlit_app.py`, `app/api_client.py`, `tests/test_states.py`.
+
+The State Map tab shades each state for a chosen drug, year and metric (**claims per beneficiary**,
+**cost per beneficiary**, **cost per claim** or **total drug cost**), with the highest and lowest
+states and a sortable table. Per-patient metrics are the default so large states don't dominate.
+
+`GET /states?drug=Ozempic&year=2022&metric=claims_per_bene` returns one row per state:
+
+```
+[..., {"state": "North Dakota", "value": 5.29}, ...]
+```
+
+- Uses state-level rows only; sums each state's rows before dividing.
+- Skips CMS-suppressed counts in ratio metrics.
+- Unknown drug, year or metric returns **400**; no data returns **404**.
+
+Shared pieces: `app/streamlit_app.py` (app shell, one tab per feature) and `app/api_client.py`
+(`api_get()` helper every view uses, with readable error messages).
+
+Tests (`tests/test_states.py`): one value per state with correct math, bad year/drug/metric
+return 400, case-insensitive drug name, no data returns 404.
+
+Run with:
+python -m pytest tests/test_states.py -v
+
+Limitation: data is by prescriber's state, not the patient's, and "per beneficiary" means per
+patient on the drug, not per Medicare enrollee.
